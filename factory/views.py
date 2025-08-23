@@ -10,7 +10,7 @@ from django.contrib.auth.mixins import LoginRequiredMixin
 
 from factory.forms import FactoryForm
 from factory.models import Product, Category
-
+from factory.services import get_product_cache
 
 
 def index(request):
@@ -43,6 +43,9 @@ class ProductListView(ListView):
     model = Product
     template_name = "factory/product_list.html"
     context_object_name = "products"
+
+    def get_queryset(self):
+        return get_product_cache()
 
 
 class ProductDetailView(DetailView):

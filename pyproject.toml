@@ -15,10 +15,8 @@ pillow = "^11.3.0"
 psycopg2 = "^2.9.10"
 python-dotenv = "^1.1.1"
 coverage = "^7.10.3"
-djangorestframework = "^3.16.1"
 redis = "^6.4.0"
 django-cors-headers = "^4.7.0"
-drf-spectacular = "^0.28.0"
 django = "4.2.2"
 
 
