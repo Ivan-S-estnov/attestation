@@ -3,7 +3,7 @@ from django.views.decorators.cache import cache_page
 
 from factory.apps import FactoryConfig
 from factory import views
-from factory.views import ProductListView, ProductCreateView, ProductDetailView, ProductUpdateView, ProductDeleteView
+from factory.views import (ProductListView, ProductCreateView, ProductDetailView, ProductUpdateView, ProductDeleteView)
 
 app_name = FactoryConfig.name
 
@@ -16,5 +16,4 @@ urlpatterns = [
     path('product/<int:pk>', cache_page(60)(ProductDetailView.as_view()), name='product_detail'),
     path('product/<int:pk>/update/', ProductUpdateView.as_view(), name='product_update'),
     path('product/<int:pk>/delete/', ProductDeleteView.as_view(), name='product_delete'),
-
 ]
